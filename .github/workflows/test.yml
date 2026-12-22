@@ -70,7 +70,7 @@ jobs:
           build: "true"
 
       - name: Run Cypress tests
-        uses: cypress-io/github-action@18016a55674bd02cabf197de5762a1710cb5577c # v7.4.9
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           start: npm run start
           wait-on: "http://localhost:3000"
